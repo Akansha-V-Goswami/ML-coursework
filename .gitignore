@@ -1,0 +1,10 @@
+# Course datasets are not shared in this repository
+data/*
+!data/README.md
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
