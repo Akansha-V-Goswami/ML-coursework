@@ -10,7 +10,7 @@ A neural network that predicts whether a gene is expressed (yes or no) from a se
 - **Validation:** stratified 5-fold cross-validation on the training set, reporting accuracy and AUROC per fold with their mean and standard deviation.
 - **Final evaluation:** the model is refit on the full training set and scored once on a held-out test set (accuracy, AUROC, per-class precision and recall, and a ROC curve).
 
-AUROC is computed from predicted probabilities, not from the hard class labels.
+AUROC is computed from predicted probabilities instead of the hard class labels.
 
 ## Run it
 
@@ -20,4 +20,3 @@ Place `06_bio_single_train.csv` and `06_bio_single_test.csv` in the repository's
 python gene_expression_mlp.py
 ```
 
-<!-- TODO: add your results here, for example the mean CV AUROC and the test AUROC, and a saved copy of the ROC curve. -->
